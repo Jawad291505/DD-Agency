@@ -70,7 +70,7 @@ export default function BlogPage() {
                                             height={post.image.height}
                                             loading={i < 3 ? 'eager' : 'lazy'}
                                             decoding="async"
-                                            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                                            className={`h-full w-full ${post.image.fit === 'contain' ? 'bg-white object-contain' : 'object-cover'} transition-transform duration-700 ease-out group-hover:scale-[1.04]`}
                                         />
                                         <div className="absolute inset-0 bg-gradient-to-t from-[#100b20]/70 to-transparent" />
                                     </div>

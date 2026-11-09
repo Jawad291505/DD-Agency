@@ -137,7 +137,7 @@ export default async function BlogPostPage({ params }) {
                                     height={post.image.height}
                                     fetchPriority="high"
                                     decoding="async"
-                                    className="aspect-[16/9] w-full object-cover"
+                                    className={`aspect-[16/9] w-full ${post.image.fit === 'contain' ? 'bg-white object-contain' : 'object-cover'}`}
                                 />
                             </figure>
                         </div>
@@ -200,7 +200,7 @@ export default async function BlogPostPage({ params }) {
                                         {related.map((p) => (
                                             <li key={p.slug}>
                                                 <a href={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#140e28] transition-colors hover:border-violet-400/40">
-                                                    <img src={p.image.src} alt="" width={p.image.width} height={p.image.height} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" />
+                                                    <img src={p.image.src} alt="" width={p.image.width} height={p.image.height} loading="lazy" decoding="async" className={`aspect-[16/9] w-full ${p.image.fit === 'contain' ? 'bg-white object-contain' : 'object-cover'}`} />
                                                     <span className="p-5">
                                                         <span className="block font-mono text-[0.62rem] uppercase tracking-[0.18em] text-violet-300/80">{p.category}</span>
                                                         <span className="mt-2 block font-serif text-[1.15rem] leading-snug text-white">{p.title}</span>
