@@ -73,7 +73,7 @@ const jsonLd = {
             ],
             sameAs: [
                 'https://www.linkedin.com/company/diversifydigital/',
-                'https://www.instagram.com/diversify.digital',
+                'https://www.instagram.com/diversify.digital.global?cnvx=YmV0YWd1dHE2dmk4',
                 'https://twitter.com/diversifydigital',
             ],
             hasOfferCatalog: {

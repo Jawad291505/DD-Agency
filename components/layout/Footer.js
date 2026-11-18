@@ -37,7 +37,7 @@ const SOCIALS = [
     },
     {
         label: 'Instagram',
-        href: 'https://www.instagram.com/diversify.digital',
+        href: 'https://www.instagram.com/diversify.digital.global?cnvx=YmV0YWd1dHE2dmk4',
         external: true,
         icon: (
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
