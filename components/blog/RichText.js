@@ -25,6 +25,13 @@ export default function RichText({ blocks }) {
                 </h2>
             )
         }
+        if (b.type === 'h3') {
+            return (
+                <h3 key={i} id={slugify(b.text)} className="mt-10 scroll-mt-28 font-sans text-[1.25rem] font-semibold leading-snug text-white sm:text-[1.4rem]">
+                    {b.text}
+                </h3>
+            )
+        }
         if (b.type === 'img') {
             return (
                 <figure key={i} className="my-10 overflow-hidden rounded-2xl border border-white/[0.08] shadow-xl shadow-black/30">
