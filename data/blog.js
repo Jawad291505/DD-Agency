@@ -895,6 +895,208 @@ export const POSTS = [
             { type: 'p', text: '**Ready to strengthen your SEO?** Get in touch at [diversifydigitalglobal.online](/#contact) and tell us about your goals.' },
         ],
     },
+    {
+        slug: 'what-is-seo-analysis',
+        title: 'What Is SEO Analysis? A Complete Guide',
+        description:
+            'What is SEO analysis? This complete guide explains what an SEO analysis covers, how to run one step by step, which tools to use, and how to turn findings into higher rankings and more traffic.',
+        date: '2026-12-25',
+        author: 'Diversify Digital Global',
+        category: 'SEO',
+        keywords: [
+            'SEO analysis',
+            'what is SEO analysis',
+            'SEO audit',
+            'how to do an SEO analysis',
+            'technical SEO',
+            'on-page SEO',
+            'keyword analysis',
+            'backlink analysis',
+            'competitor analysis',
+            'SEO tools',
+            'Core Web Vitals',
+        ],
+        image: {
+            src: '/blog/what-is-seo-analysis.jpg',
+            alt: 'What is SEO Analysis? A Complete Guide: a magnifying glass over the word SEO beside a laptop showing a rising growth chart, with a checklist reading Check Performance, Find Issues, Improve Ranking, and the Diversify Digital logo',
+            width: 1600,
+            height: 1200,
+            // Text-heavy graphic: show it whole instead of cropping to 16:9.
+            fit: 'contain',
+        },
+        content: [
+            { type: 'p', text: "You may have a good website, publish regularly, and even invest in marketing, yet still wonder why traffic isn't growing. Often the answer lies in details you can't see by simply looking at your pages. That's where SEO analysis comes in." },
+            { type: 'p', text: 'This complete guide explains what SEO analysis is, what it covers, how to carry one out step by step, and how to turn the findings into real improvements in search visibility.' },
+
+            { type: 'h2', text: 'What Is SEO Analysis?' },
+            { type: 'p', text: "SEO analysis is the process of evaluating your website's performance in search engines to understand what's working, what isn't, and what to improve. It looks at your content, technical health, links, keywords, and user experience, and compares them against your goals and your competitors." },
+            { type: 'p', text: "The result is a clear picture of your current position and a prioritized list of actions that can improve rankings, traffic, and conversions. It's often delivered as an SEO audit or report, but it works best as an ongoing habit rather than a one-time exercise." },
+
+            { type: 'h2', text: 'Why SEO Analysis Matters' },
+            {
+                type: 'ul',
+                items: [
+                    "**It shows where you stand.** You can't improve what you haven't measured.",
+                    '**It uncovers hidden problems.** Crawl errors, slow pages, and duplicate content can quietly hold back performance.',
+                    '**It reveals opportunities.** Keyword gaps and underperforming pages often point to quick wins.',
+                    '**It guides smarter spending.** Knowing what drives results helps you invest time and budget where they count.',
+                    '**It keeps you competitive.** Search results change, and so do your competitors, so regular analysis helps you adapt.',
+                ],
+            },
+
+            { type: 'h2', text: 'What Does an SEO Analysis Cover?' },
+            { type: 'p', text: 'A thorough analysis usually spans several areas that work together.' },
+            { type: 'h3', text: '1. Technical SEO' },
+            { type: 'p', text: 'This reviews the foundation that lets search engines access and understand your site.' },
+            {
+                type: 'ul',
+                items: [
+                    'Crawlability and indexing, including robots.txt, sitemaps, and canonical tags',
+                    'Site structure, URLs, redirects, and broken links',
+                    'Page speed and Core Web Vitals',
+                    'Mobile friendliness',
+                    'HTTPS and security',
+                    'Structured data',
+                ],
+            },
+            { type: 'h3', text: '2. On-Page SEO' },
+            { type: 'p', text: 'This examines the content and elements on each page.' },
+            {
+                type: 'ul',
+                items: [
+                    'Title tags and meta descriptions',
+                    'Heading structure',
+                    'Keyword usage and search intent match',
+                    'Image optimization and alt text',
+                    'Internal linking',
+                    'Content quality, depth, and freshness',
+                ],
+            },
+            { type: 'h3', text: '3. Keyword Analysis' },
+            { type: 'p', text: 'This looks at the terms people use to find businesses like yours.' },
+            {
+                type: 'ul',
+                items: [
+                    'Which keywords you currently rank for, and in what positions',
+                    "Which valuable keywords you're missing",
+                    'How competitive each term is',
+                    'Whether your pages match what searchers actually want',
+                ],
+            },
+            { type: 'h3', text: '4. Off-Page SEO and Backlinks' },
+            { type: 'p', text: 'This assesses how the rest of the web sees you.' },
+            {
+                type: 'ul',
+                items: [
+                    'The number, quality, and relevance of sites linking to yours',
+                    'Anchor text patterns and link diversity',
+                    'Risky or low-quality links',
+                    'Brand mentions and online reputation',
+                ],
+            },
+            { type: 'h3', text: '5. Competitor Analysis' },
+            { type: 'p', text: 'This compares your performance with others in your market.' },
+            {
+                type: 'ul',
+                items: [
+                    'Who ranks for your target keywords',
+                    'What kinds of content they publish',
+                    'Where their links come from',
+                    'Gaps you can fill or strengths you can learn from',
+                ],
+            },
+            { type: 'h3', text: '6. User Experience and Conversion' },
+            { type: 'p', text: 'Rankings only matter if visitors take action.' },
+            {
+                type: 'ul',
+                items: [
+                    'Bounce and engagement patterns',
+                    'Navigation and layout clarity',
+                    'Calls to action and conversion paths',
+                    'Performance across devices',
+                ],
+            },
+            { type: 'h3', text: '7. Local SEO (If Relevant)' },
+            { type: 'p', text: 'For businesses serving a specific area, this checks business profile accuracy, consistent contact details, reviews, and local content.' },
+
+            { type: 'h2', text: 'How to Perform an SEO Analysis: Step by Step' },
+            { type: 'p', text: '**Step 1: Define your goals.** Decide what success looks like, such as more qualified leads, higher rankings for key services, or increased online sales. Goals determine which metrics matter.' },
+            { type: 'p', text: '**Step 2: Gather your baseline data.** Review current traffic, top pages, keyword rankings, conversions, and sources of visitors using analytics and search console reports.' },
+            { type: 'p', text: '**Step 3: Crawl your website.** Use a crawling tool to scan your pages as a search engine would, identifying broken links, redirect problems, missing tags, and duplicate content.' },
+            { type: 'p', text: '**Step 4: Check technical performance.** Test page speed, mobile usability, indexing status, and security on your most important pages.' },
+            { type: 'p', text: '**Step 5: Review on-page elements.** Evaluate titles, descriptions, headings, content depth, and internal links, especially on pages meant to bring in leads.' },
+            { type: 'p', text: "**Step 6: Research keywords.** Identify what your audience searches for, where you already perform, and where you're missing opportunities." },
+            { type: 'p', text: '**Step 7: Analyze your backlink profile.** Look at who links to you, the quality of those links, and how you compare with competitors.' },
+            { type: 'p', text: '**Step 8: Study competitors.** Examine the sites outranking you to understand their strengths and spot gaps.' },
+            { type: 'p', text: '**Step 9: Prioritize and plan.** Sort findings by impact and effort. Fix critical problems first, then tackle improvements that offer the biggest gains.' },
+            { type: 'p', text: '**Step 10: Implement, track, and repeat.** Make the changes, monitor results, and schedule regular follow-up analyses.' },
+
+            { type: 'h2', text: 'Tools Commonly Used for SEO Analysis' },
+            { type: 'p', text: 'No single tool does everything, so many analysts combine a few.' },
+            {
+                type: 'ul',
+                items: [
+                    '**Google Search Console:** shows how Google sees your site, including indexing, queries, and clicks.',
+                    '**Google Analytics:** reveals how visitors behave and which channels convert.',
+                    '**PageSpeed Insights and Lighthouse:** measure performance and user experience.',
+                    '**Website crawlers:** scan your site for technical and on-page issues.',
+                    '**Keyword and backlink tools:** support research on rankings, competitors, and links.',
+                ],
+            },
+            { type: 'p', text: 'Tools provide data, but the real value comes from interpreting it in the context of your business goals.' },
+
+            { type: 'h2', text: 'Key Metrics to Track' },
+            {
+                type: 'ul',
+                items: [
+                    'Organic traffic and its trend over time',
+                    'Keyword rankings for priority terms',
+                    'Click-through rate from search results',
+                    'Conversions and leads from organic search',
+                    'Core Web Vitals and page speed',
+                    'Indexed pages and crawl errors',
+                    'Quality and growth of backlinks',
+                ],
+            },
+            { type: 'p', text: 'Focus on trends and outcomes rather than isolated numbers. A steady rise in qualified leads from organic search matters more than a short spike in visits.' },
+
+            { type: 'h2', text: 'Common SEO Analysis Mistakes' },
+            {
+                type: 'ul',
+                items: [
+                    '**Fixing everything equally.** Without prioritization, effort goes to low-impact tasks.',
+                    '**Relying on one tool.** Different tools show different parts of the picture.',
+                    "**Ignoring search intent.** Ranking for a keyword doesn't help if the page doesn't match what people want.",
+                    "**Chasing rankings over results.** Traffic that doesn't convert has limited value.",
+                    '**Treating it as a one-time task.** Sites, competitors, and algorithms keep changing.',
+                    '**Skipping follow-through.** An audit only helps if its recommendations are actually implemented.',
+                ],
+            },
+
+            { type: 'h2', text: 'How Often Should You Do an SEO Analysis?' },
+            { type: 'p', text: 'A full analysis every few months suits many businesses, with lighter monthly monitoring of key metrics in between. Run an extra review after a website redesign, migration, major content change, or a sudden drop in traffic.' },
+
+            { type: 'h2', text: 'Frequently Asked Questions' },
+            {
+                type: 'faq',
+                items: [
+                    { q: 'What is SEO analysis in simple terms?', a: "It's a review of how well your website performs in search engines, covering technical health, content, keywords, links, and competitors, with recommendations to improve." },
+                    { q: 'What is the difference between an SEO analysis and an SEO audit?', a: 'The terms are often used interchangeably. An audit usually refers to a structured, point-in-time review, while analysis can also include ongoing monitoring and interpretation of data.' },
+                    { q: 'How long does an SEO analysis take?', a: 'It depends on the size and complexity of your website. A small site can be reviewed within days, while larger sites require more time.' },
+                    { q: 'Can I do an SEO analysis myself?', a: 'Yes, especially for basic checks using free tools. For deeper technical or competitive analysis, specialist expertise can uncover issues that are easy to miss.' },
+                    { q: 'How soon will I see results after making changes?', a: 'Search engines need time to recrawl and reassess your pages. Some improvements show within weeks, while others take several months.' },
+                    { q: 'What is the most important part of an SEO analysis?', a: "There isn't a single one. Technical health, content quality, and links all work together, so the best approach is to find the issues with the biggest impact on your goals and fix those first." },
+                    { q: 'Does SEO analysis include competitor research?', a: 'A thorough analysis usually does, because understanding who ranks above you and why helps you find realistic opportunities.' },
+                    { q: 'Is SEO analysis worth it for small businesses?', a: 'Yes. It helps small businesses focus limited time and budget on the changes most likely to improve visibility and leads.' },
+                ],
+            },
+
+            { type: 'h2', text: 'The Takeaway' },
+            { type: 'p', text: 'SEO analysis gives you a clear, evidence-based view of how your website performs in search and what to do next. By reviewing technical health, on-page elements, keywords, backlinks, competitors, and user experience, and then acting on the highest-impact findings, you build steady, sustainable growth.' },
+            { type: 'p', text: "At **Diversify Digital Global**, we bring together digital marketing, software engineering, and cloud expertise, so the issues an analysis uncovers can be fixed properly at the source. If you'd like a clearer view of how your website is performing, we'd be glad to help." },
+            { type: 'p', text: '**Want to know how your site measures up?** Get in touch at [diversifydigitalglobal.online](/#contact) and tell us about your goals.' },
+        ],
+    },
 ]
 
 export const getPost = (slug) => POSTS.find((p) => p.slug === slug)
