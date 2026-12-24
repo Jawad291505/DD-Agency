@@ -1,29 +1,34 @@
 import './globals.css'
-import { Inter, Fraunces, JetBrains_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import SmoothScroll from '@/components/effects/SmoothScroll'
 import Cursor from '@/components/effects/Cursor'
 import Torch from '@/components/effects/Torch'
 
-const inter = Inter({
-    subsets: ['latin'],
+// Fonts are self-hosted (latin variable subsets from Fontsource, OFL-1.1) so the
+// build never has to download them from Google Fonts.
+const inter = localFont({
+    src: './fonts/inter-latin-wght-normal.woff2',
     display: 'swap',
     variable: '--font-inter',
-    weight: ['400', '500', '600'],
+    weight: '100 900',
+    style: 'normal',
 })
 
-const fraunces = Fraunces({
-    subsets: ['latin'],
+const fraunces = localFont({
+    src: [
+        { path: './fonts/fraunces-latin-opsz-normal.woff2', weight: '100 900', style: 'normal' },
+        { path: './fonts/fraunces-latin-opsz-italic.woff2', weight: '100 900', style: 'italic' },
+    ],
     display: 'swap',
     variable: '--font-fraunces',
-    style: ['normal', 'italic'],
-    axes: ['opsz'],
 })
 
-const jetbrains = JetBrains_Mono({
-    subsets: ['latin'],
+const jetbrains = localFont({
+    src: './fonts/jetbrains-mono-latin-wght-normal.woff2',
     display: 'swap',
     variable: '--font-mono',
-    weight: ['400', '500'],
+    weight: '100 800',
+    style: 'normal',
 })
 
 const SITE_URL = 'https://www.diversifydigitalglobal.online'
